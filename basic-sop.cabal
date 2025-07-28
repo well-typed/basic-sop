@@ -17,7 +17,7 @@ category:            Generics
 build-type:          Simple
 cabal-version:       1.24
 extra-doc-files:     CHANGELOG.md
-tested-with:         GHC==8.10.7, GHC==9.0.2, GHC==9.2.8, GHC==9.4.7, GHC==9.6.3, GHC==9.8.1
+tested-with:         GHC==8.10.7, GHC==9.0.2, GHC==9.2.8, GHC==9.4.7, GHC==9.6.3, GHC==9.8.1, GHC==9.10.2, GHC==9.12.2
 
 source-repository head
   type:                git
