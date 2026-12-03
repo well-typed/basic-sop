@@ -1,5 +1,9 @@
 # Revision history for basic-sop
 
+## 0.3.1 -- 2026-12-03
+
+* Relax bounds, support GHC up to 9.14 (includes #13 by Pi Delport)
+
 ## 0.3.0 -- 2023-11-08
 
 * Started CHANGELOG.md
